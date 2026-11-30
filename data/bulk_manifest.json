@@ -1,28 +1,28 @@
 {
-  "local_updated_at": "2026-11-23T21:34:07Z",
-  "scryfall_updated_at": "2026-11-23T10:06:22.277+00:00",
+  "local_updated_at": "2026-11-30T22:44:37Z",
+  "scryfall_updated_at": "2026-11-30T22:06:36.896+00:00",
   "oracle_count": 39412,
-  "total_entries": 120183,
+  "total_entries": 120186,
   "file_size_mb": 9.4,
   "format_version": 3,
   "indexes": {
     "default_cards": {
       "filename": "prints_index.json",
-      "source_updated_at": "2026-11-23T10:06:22.277+00:00",
-      "source_records": 120275,
-      "size_bytes": 9812115,
+      "source_updated_at": "2026-11-30T22:06:36.896+00:00",
+      "source_records": 120278,
+      "size_bytes": 9812324,
       "indexed_keys": 39412
     },
     "oracle_cards": {
       "filename": "oracle_index.json",
-      "source_updated_at": "2026-11-23T10:02:36.425+00:00",
+      "source_updated_at": "2026-11-30T22:01:58.638+00:00",
       "source_records": 39412,
-      "size_bytes": 42649852,
+      "size_bytes": 42646313,
       "indexed_keys": 39412
     },
     "rulings": {
       "filename": "rulings_index.json",
-      "source_updated_at": "2026-11-23T10:00:32.792+00:00",
+      "source_updated_at": "2026-11-30T22:00:33.982+00:00",
       "source_records": 80928,
       "size_bytes": 19335621,
       "indexed_keys": 20387
